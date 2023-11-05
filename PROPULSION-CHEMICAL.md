@@ -150,6 +150,3 @@ The amateur builder should use only good flaring tools and should form or bend t
 - Use Teflon tap where fittings screw into fuel tank, valve, or other components having pipe threads!
 - No other pipe thread compound should be used, especially on gaseous oxygen components
 
-
-> [!NOTE]
-> Stuff
