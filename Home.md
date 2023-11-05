@@ -15,6 +15,6 @@ This site was built using [GitHub Pages](https://pages.github.com/)
 
 !(https://upload.wikimedia.org/wikipedia/commons/6/6e/Golde33443.jpg)
 
--This is a list.
-*This is a list
-+This is a list
+- This is a list.
+* This is a list
++ This is a list
