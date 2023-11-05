@@ -8,7 +8,7 @@ Feed system for amateur rocket engine testing consists of
 
 ![image](https://github.com/usfsoar/torito-23-24/assets/136116008/f112a64a-1f80-4f51-ab6a-91098168e574)
 
-# FUEL TANK
+## FUEL TANK
 What is a fuel tank?
 -	Closed vessel
 -	Contains the liquid fuel at moderate pressure (300-500psi)
@@ -24,7 +24,7 @@ The tank should have enough ports, or the tank plumbing should be so arranged so
 -	Load and Vent Port
 -	Fuel outlet and drain
 
-# DETERMING THE WALL THICKNESS
+## DETERMING THE WALL THICKNESS
 ![image](https://github.com/usfsoar/torito-23-24/assets/136116008/fdebb5fc-84f7-454d-8af8-313f95f9c273)
 
 ***
@@ -34,3 +34,22 @@ The tank should have enough ports, or the tank plumbing should be so arranged so
 -	D is the outside diameter of the tank
 -	T_w is the wall thickeness
 -	S is the allowable stress
+
+
+## How is the size of the tank determined?
+-       By the size of the rocket engine
+-       By the desired operating time
+
+
+
+
+***
+
+# `PROPELLANT CONTROL VALVES`
+
+What is the purpose of propellant control valves
+-	Allow the operator to start and then manually remote-control the flow of each propellant into the engine
+What are the requirements for propellant control valves
+-	Stainless steel needle valves with Teflon packing or seals
+-	Should be mounted near the tanks and engine of the test stand and operated remotely by means of valve stem extensions (Test Stand notes coming soon)
+-	Valves should be sized to afford a range of flow control with minimum pressure drop across the valve
