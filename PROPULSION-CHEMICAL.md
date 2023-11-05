@@ -30,9 +30,9 @@
 
 > [O-ring Options](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#o-ring-material-choice)
 
-> [Material option for injector](https://usfedu.sharepoint.com/:w:/t/SocietyofAeronauticsandRocketryGRP/EXi5wswxNrRLoyrFTwYUu10BsqtTcW4df5LvhXf4_wWs8w?e=sBaCGL)
+> [Material option for injector](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#material-options)
 
-> [High Temperature Characteristics of Stainless Steel](https://usfedu.sharepoint.com/:b:/r/teams/SocietyofAeronauticsandRocketryGRP/Shared%20Documents/Torito/Torito_Propulsion/Injector%20Materials/%5Bhigh_temperaturecharacteristicsofstainlesssteel_9004_.pdf)
+> [High Temperature Characteristics of Stainless Steel](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL/_edit#high-temperature-characteristics-of-stainless-steel)
 
 
 
