@@ -1,6 +1,6 @@
-# TORITO FALL 2023 - SPRING 2025
+# TORITO FALL 2023 - SPRING 2024
 
 **There are 3 main pages in this wiki**
-- Propulsion/Chemical
+- Propulsion/Chemical 
 - Structures
 - Electronics
