@@ -52,4 +52,4 @@ What is the purpose of propellant control valves
 What are the requirements for propellant control valves
 -	Stainless steel needle valves with Teflon packing or seals
 -	Should be mounted near the tanks and engine of the test stand and operated remotely by means of valve stem extensions (Test Stand notes coming soon)
--	Valves should be sized to afford a range of flow control with minimum pressure drop across the valve
+-	`Valves` should be sized to afford a range of flow control with minimum pressure drop across the valve
