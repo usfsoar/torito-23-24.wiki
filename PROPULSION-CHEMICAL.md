@@ -39,10 +39,12 @@ What is a fuel tank?
 -	Closed vessel
 -	Contains the liquid fuel at moderate pressure (300-500psi)
 
+
 Considerations when choosing a tank
--	Nearly all tanks are thin wall pressure vessels made for aircraft service
--	Additional outlets or welding to the tank wall could seriously weaken the tank
--	In ALL cases, tank must be hydrostatically tested to be at least 1.5 times the desired operating pressure before use in the rocket engine feed system
+> [!IMPORTANT]
+>-	Nearly all tanks are thin wall pressure vessels made for aircraft service
+>-	Additional outlets or welding to the tank wall could seriously weaken the tank
+>-	In ALL cases, tank must be hydrostatically tested to be at least 1.5 times the desired operating pressure before use in the rocket engine feed system
 
 The tank should have enough ports, or the tank plumbing should be so arranged so that  the following are available:
 -	Safety Relief Valve (Spring loaded or burst disc)
