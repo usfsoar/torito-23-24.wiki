@@ -23,6 +23,15 @@
 
 > [Plumbing](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#pressure-gauge)
 
+***
+
+# INJECTOR FILES FROM SHAREPOINT
+[Injector Materials Folder](https://usfedu.sharepoint.com/:u:/r/teams/SocietyofAeronauticsandRocketryGRP/SitePages/[Home](https://usfedu.sharepoint.com/:u:/r/teams/SocietyofAeronauticsandRocketryGRP/SitePages/Home.aspx?csf=1&web=1&e=dT0GRt).aspx?csf=1&web=1&e=dT0GRt)
+
+>
+
+
+
 
 # `Summary from How to Design, Build and Test Small Rocket Engines : TESTNG EQUIPMENT`
 
@@ -150,3 +159,19 @@ The amateur builder should use only good flaring tools and should form or bend t
 - Use Teflon tap where fittings screw into fuel tank, valve, or other components having pipe threads!
 - No other pipe thread compound should be used, especially on gaseous oxygen components
 
+
+***
+
+# O-RING MATERIAL CHOICE
+:hammer_and_wrench:
+[O-ring Options](https://usfedu.sharepoint.com/:x:/t/SocietyofAeronauticsandRocketryGRP/EToAsjv9V9hBi3AYFOeNGxIBkGw4qh2WhMNhiircPe7Tnw?e=udK3as)
+
+***
+# MATERIAL OPTIONS
+:hammer_and_wrench:
+[Material option for Injector](https://usfedu.sharepoint.com/:w:/t/SocietyofAeronauticsandRocketryGRP/EXi5wswxNrRLoyrFTwYUu10BsqtTcW4df5LvhXf4_wWs8w?e=sBaCGL)
+
+***
+# High Temperature Characteristics of Stainless Steel
+:hammer_and_wrench:
+[High Temperature Characteristics of Stainless Steel](https://usfedu.sharepoint.com/:b:/r/teams/SocietyofAeronauticsandRocketryGRP/Shared%20Documents/Torito/Torito_Propulsion/Injector%20Materials/[high_temperaturecharacteristicsofstainlesssteel_9004_.pdf)
