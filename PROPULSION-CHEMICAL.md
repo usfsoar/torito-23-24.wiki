@@ -1,9 +1,7 @@
 # TABLE OF CONTENTS 
 
 
-[`Summary from How to Design, Build and Test Small Rocket Engines : TESTNG EQUIPMENT](#Summary-from-How-to-Design-,-Build-and-Test-Small-Rocket-Engines-:-TESTNG-EQUIPMENT)
-
-
+[Summary from How to Design, Build and Test Small Rocket Engines : TESTNG EQUIPMENT](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#summary-from-how-to-design-build-and-test-small-rocket-engines--testng-equipment)
 
 
 
