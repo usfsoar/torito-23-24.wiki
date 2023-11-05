@@ -1,6 +1,8 @@
 
 # [Summary from How to Design, Build and Test Small Rocket Engines : TESTNG EQUIPMENT](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#summary-from-how-to-design-build-and-test-small-rocket-engines--testng-equipment)
 
+> [LINK TO RESOURCE](https://spacha.github.io/How-to-Rocket/)
+
 > [Fuel Tank](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#fuel-tank)
 
 > [Wall Thickness](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#determing-the-wall-thickness)
@@ -104,8 +106,9 @@ This includes
 ## CHECK VALVES
 What is the purpose of check valves?
 -	Permit fluid flow in one direction
-What is recommended for check valves
--	¼-inches line size is recommended for all functions shown below (with exception of gaseous oxygen line check valve which should feature metal-to-metal seats and be at least 3/8 inch line size
+> [!IMPORTANT]
+>What is recommended for check valves
+>-	¼-inches line size is recommended for all functions shown below (with exception of gaseous oxygen line check valve which should feature metal-to-metal seats and be at least 3/8 inch line size
 -	Check valves `MUST` be thoroughly cleaned prior to use and tested to ensure that the valve is working properly
 
 
@@ -134,7 +137,8 @@ What is the recommendations for pressure gauges
 - Bronze Bourdon-tube pressure gauges
 - Offer accuracy, ruggedness, low cost 
 - When cleaned, they are fully compatible with gaseous oxygen or hydrocarbon fuel (like ethanol)
-- Small high pressure gauges (2.5 or 3 inch diameter) should be used by the amateur builder for measuring pressure in the high pressure gas cylinders or manifolds
+> [!IMPORTANT]
+>- Small high pressure gauges (2.5 or 3 inch diameter) should be used by the amateur builder for measuring pressure in the high pressure gas cylinders or manifolds
 
 Gauges for Fuel, Oxygen, Water and Combustion Chamber Pressure
 - Should be AT LEAST 3.5 inch diameter for easy reading from a distance
