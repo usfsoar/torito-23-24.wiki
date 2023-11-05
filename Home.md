@@ -43,4 +43,6 @@ This site was built using [GitHub Pages](https://pages.github.com/)
 
 
 [^1]: To add line breaks within a footnote, prefix new lines with 2 spaces.
-  This is a second line
+  This is a second line.
+
+[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
