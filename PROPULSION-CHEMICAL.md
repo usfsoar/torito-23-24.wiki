@@ -1,4 +1,4 @@
-# Summary from How to Design, Build and Test Small Rocket Engines : TESTNG EQUIPMENT
+# `Summary from How to Design, Build and Test Small Rocket Engines : TESTNG EQUIPMENT`
 
 Feed system for amateur rocket engine testing consists of 
 1.	Tank to store liquid fuel.
@@ -52,4 +52,74 @@ What is the purpose of propellant control valves
 What are the requirements for propellant control valves
 -	Stainless steel needle valves with Teflon packing or seals
 -	Should be mounted near the tanks and engine of the test stand and operated remotely by means of valve stem extensions (Test Stand notes coming soon)
--	`Valves` should be sized to afford a range of flow control with minimum pressure drop across the valve
+-	Valves should be sized to afford a range of flow control with minimum pressure drop across the valve
+
+## OTHER VALVES
+This includes
+-	Fuel tank vent and fill valve
+-	Drain valve
+-	Nitrogen Purge Valve
+-	Inexpensive, high quality ball valves are highly recommended for these functions as they offer positive shut-off , easy operation with handle indication of on or off, and full lin operating
+-	Brass or stainless steel valve bodies with Teflon seals are acceptable, and the valves may be line or panel mounted
+
+## CHECK VALVES
+What is the purpose of check valves?
+-	Permit fluid flow in one direction
+What is recommended for check valves
+-	¼-inches line size is recommended for all functions shown below (with exception of gaseous oxygen line check valve which should feature metal-to-metal seats and be at least 3/8 inch line size
+-	Check valves `MUST` be thoroughly cleaned prior to use and tested to ensure that the valve is working properly
+
+
+## RELIEF VALVES
+What is the purpose of the relief valves?
+- Prevents tank failure in the event of over-pressurization. 
+- This may occur if the gaseous nitrogen regulator failed to function or shut-off properly
+
+What are the recommendation for a relief valves?
+- Adjustable spring-loaded relief valve is recommended because: 
+  - \(+) It may be set to different pressures as feed system uses change.
+  - \(+) It does not have to be replaced.
+
+- Alternative device: Burst Disc
+  - \(+) Ruptures at a preset pressure and relieves the overpressure in the tank.
+  - \(-) Requires replacement after actuation and is not pressure adjustable.
+  - \(-) Different disc must be used for each pressure range desired.
+
+## FUEL FILTER
+What is the purpose of a fuel filter?
+- Filter out particles down to ten microns in size
+- Fuel injection holes on small liquid-fuel rocket engines are easily plugged with contaminants from the fuel tank and control system
+
+## PRESSURE GAUGE
+What is the recommendations for pressure gauges
+- Bronze Bourdon-tube pressure gauges
+- Offer accuracy, ruggedness, low cost 
+- When cleaned, they are fully compatible with gaseous oxygen or hydrocarbon fuel (like ethanol)
+- Small high pressure gauges (2.5 or 3 inch diameter) should be used by the amateur builder for measuring pressure in the high pressure gas cylinders or manifolds
+
+Gauges for Fuel, Oxygen, Water and Combustion Chamber Pressure
+- Should be AT LEAST 3.5 inch diameter for easy reading from a distance
+- 3.5 Acaloy gauges of Helicoid are recommended because of their reliability and low cost
+- These gauges are easily panel mounted and make a neat test stand installation
+
+
+
+
+
+## PLUMBING
+What does it mean by plumbing?
+- Refers to the flow tubes and fittings used to collect the component discussed previously.
+
+What are some plumbing recommendations?
+- ¼ inch diameter stainless steel tubing for the Fuel and Nitrogen Systems
+- 3/8 inches diameter stainless tuving for oxygen line
+- Flare fitting with metal-to-metal seats are recommended for joining tubing to other components
+- ¼ and 3/8 inch diameter copper tubing cab be used for fuel, oxygen and nitrogen supply system, but it is not as desirable as stainless steel is more easily flared
+
+The amateur builder should use only good flaring tools and should form or bend tubing only with a tube bender
+- Use Teflon tape
+- Use Teflon tap where fittings screw into fuel tank, valve, or other components having pipe threads!
+- No other pipe thread compound should be used, especially on gaseous oxygen components
+
+
+
