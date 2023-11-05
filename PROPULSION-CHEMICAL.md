@@ -181,3 +181,7 @@ The amateur builder should use only good flaring tools and should form or bend t
 # High Temperature Characteristics of Stainless Steel
 :hammer_and_wrench:
 [High Temperature Characteristics of Stainless Steel](https://usfedu.sharepoint.com/:b:/r/teams/SocietyofAeronauticsandRocketryGRP/Shared%20Documents/Torito/Torito_Propulsion/Injector%20Materials/[high_temperaturecharacteristicsofstainlesssteel_9004_.pdf)
+
+
+
+
