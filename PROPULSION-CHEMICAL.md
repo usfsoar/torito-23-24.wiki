@@ -42,15 +42,6 @@
 
 
 
-***
-
-
-
-
-
-
-
-
 # `Summary from How to Design, Build and Test Small Rocket Engines : TESTNG EQUIPMENT`
 
 Feed system for amateur rocket engine testing consists of 
