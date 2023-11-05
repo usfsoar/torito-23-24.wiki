@@ -1,5 +1,6 @@
 # Test Link
 # anchors-in-markdown
+## 1. Executive Summary
 
 Welcome to the torito-23-24 wiki
 This is a <sub>subscript</sub>
@@ -65,5 +66,5 @@ This site was built using [GitHub Pages](https://pages.github.com/)
 blah blah blah
 
 
-[create an anchor](#anchors-in-markdown)
+[link to the previous header](#1-executive-summary)
 blah blah blah
