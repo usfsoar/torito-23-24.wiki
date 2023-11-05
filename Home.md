@@ -40,3 +40,7 @@ This site was built using [GitHub Pages](https://pages.github.com/)
 - [ ] \(Optional)
 
 :innocent:
+
+
+[^1]: To add line breaks within a footnote, prefix new lines with 2 spaces.
+  This is a second line
