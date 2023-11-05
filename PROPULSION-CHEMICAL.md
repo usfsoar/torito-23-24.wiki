@@ -28,7 +28,11 @@
 # INJECTOR FILES FROM SHAREPOINT
 [Injector Materials Folder](https://usfedu.sharepoint.com/:u:/r/teams/SocietyofAeronauticsandRocketryGRP/SitePages/[Home](https://usfedu.sharepoint.com/:u:/r/teams/SocietyofAeronauticsandRocketryGRP/SitePages/Home.aspx?csf=1&web=1&e=dT0GRt).aspx?csf=1&web=1&e=dT0GRt)
 
->
+> [O-ring Options](https://usfedu.sharepoint.com/:x:/t/SocietyofAeronauticsandRocketryGRP/EToAsjv9V9hBi3AYFOeNGxIBkGw4qh2WhMNhiircPe7Tnw?e=udK3as)
+
+> [Material option for injector](https://usfedu.sharepoint.com/:w:/t/SocietyofAeronauticsandRocketryGRP/EXi5wswxNrRLoyrFTwYUu10BsqtTcW4df5LvhXf4_wWs8w?e=sBaCGL)
+
+> [High Temperature Characteristics of Stainless Steel](https://usfedu.sharepoint.com/:b:/r/teams/SocietyofAeronauticsandRocketryGRP/Shared%20Documents/Torito/Torito_Propulsion/Injector%20Materials/%5Bhigh_temperaturecharacteristicsofstainlesssteel_9004_.pdf)
 
 
 
