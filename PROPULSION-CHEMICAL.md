@@ -188,5 +188,15 @@ The amateur builder should use only good flaring tools and should form or bend t
 [High Temperature Characteristics of Stainless Steel](https://usfedu.sharepoint.com/:b:/r/teams/SocietyofAeronauticsandRocketryGRP/Shared%20Documents/Torito/Torito_Propulsion/Injector%20Materials/[high_temperaturecharacteristicsofstainlesssteel_9004_.pdf)
 
 
+***
+# PIPING AND PIPE FITTINGS
 
+## Design Factor versus Safety Factor 
+:hammer_and_wrench:[Design Factor versus Safety Factor](https://www.uni-bell.org/portals/0/ResourceFile/design-factor-and-safety-factor-explained.pdf#:~:text=The%20AWWA%20C900%20and%20C909%20standards%20define%20%E2%80%9Cdesign,%28HDS%29%20from%20which%20the%20Pressure%20Class%20is%20calculated.%E2%80%9D)
 
+![image](https://github.com/usfsoar/torito-23-24/assets/136116008/3cbec872-46a4-4d6d-b2c5-bb4c965834b4)
+
+![image](https://github.com/usfsoar/torito-23-24/assets/136116008/128f78ec-b828-409a-8168-c658dba0ead4)
+
+> [!NOTE]
+> Uni-Bell recommends that engineers maintain the practice of using 2.0 as the minimum safety factor for design
