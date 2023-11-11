@@ -36,21 +36,21 @@
 
 
 
-# PIPING AND PIPE FITTINGS https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#piping-and-pipe-fittings
+# [PIPING AND PIPE FITTINGS](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#piping-and-pipe-fittings)
 
 > [Design Factor versus Safety Factor](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#design-factor-versus-safety-factor)
 
-> [Swagelok Gaugeable Tube Fittings and Adapter Fittings(https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#swagelok-gaugeable-tube-fittings-and-adapter-fittings)
+> [Swagelok Gaugeable Tube Fittings and Adapter Fittings](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#swagelok-gaugeable-tube-fittings-and-adapter-fittings)
 
-> [How to Identify and Measure Pipe Fittings] (https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#how-to-identify-and-measure-pipe-fittings)
+> [How to Identify and Measure Pipe Fittings](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#how-to-identify-and-measure-pipe-fittings)
 
-> [How to Measure Pipe Size for Unthreaded Pipe and Pipe Fittings] (https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#how-to-measure-pipe-size-for-unthreaded-pipe-and-pipe-fittings)
+> [How to Measure Pipe Size for Unthreaded Pipe and Pipe Fittings](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#how-to-measure-pipe-size-for-unthreaded-pipe-and-pipe-fittings)
 
-> [Selection Criteria for Pipe Fittings) (https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#selection-criteria-for-pipe-fittings)
+> [Selection Criteria for Pipe Fittings](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#selection-criteria-for-pipe-fittings)
 
-> [Threaded Fluid Fittings] (https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#threaded-fluid-fittings)
+> [Threaded Fluid Fittings](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#threaded-fluid-fittings)
 
-> [Thread Fittings in Cooling Systems) (https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#thread-fittings-in-cooling-systems)
+> [Thread Fittings in Cooling Systems](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL#thread-fittings-in-cooling-systems)
 
 
 
