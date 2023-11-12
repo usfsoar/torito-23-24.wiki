@@ -83,7 +83,7 @@ Include major components, flow paths, and connections.
 - Have the P&ID reviewed by team members.
 - Ensure that all components are accurately represented.
 
-# 10.2. Obtain Approval:
+10.2. Obtain Approval:
 - Obtain approval from project leads or relevant stakeholders before proceeding with the water flow test.
 
 # Step 11: Document and Archive
