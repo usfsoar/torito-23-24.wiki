@@ -3,4 +3,4 @@
 **There are 3 main pages in this wiki**
 - [Propulsion/Chemical](https://github.com/usfsoar/torito-23-24/wiki/PROPULSION-CHEMICAL) 
 - Structures
-- Electronics
+- [Electronics](https://github.com/usfsoar/torito-23-24/wiki/Electronics)
