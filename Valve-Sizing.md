@@ -72,6 +72,6 @@ Process Sensitivity
 System Media
 - Understand material compatibility between all elements of your regulator and your system media
 
->[Note!]:
+> [Note!]:
 > Your regulator supplier should be able to provide you with sizing information, pressure and flow requirements, temperature ranges, and the correct mode of control for your system needs. 
 
