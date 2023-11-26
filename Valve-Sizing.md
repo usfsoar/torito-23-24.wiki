@@ -78,11 +78,11 @@ System Media
 *** 
 # Valve Sizing and Selection
 
->[!Tip]:
-https://www.swagelok.com/en/toolbox/cv-calculator
+> [!Tip]:
+> https://www.swagelok.com/en/toolbox/cv-calculator
 
--This calculator can be used to help select a valve with enough flow capacity for a given application. 
--The valve flow coefficient (Cv) is a convenient way to represent flow capacity of a valve across a range of fluids and process parameters. 
--The Cv calculator will calculate either Cv or flow using the supplied additional parameters of fluid, inlet and outlet pressure, and fluid temperature. The calculations can be performed for either liquid or gas flow. 
--Choosing a valve with a Cv value sufficiently larger than the calculated Cv will help provide expected flow performance.
+- This calculator can be used to help select a valve with enough flow capacity for a given application. 
+- The valve flow coefficient (Cv) is a convenient way to represent flow capacity of a valve across a range of fluids and process parameters. 
+- The Cv calculator will calculate either Cv or flow using the supplied additional parameters of fluid, inlet and outlet pressure, and fluid temperature. - The calculations can be performed for either liquid or gas flow. 
+- Choosing a valve with a Cv value sufficiently larger than the calculated Cv will help provide expected flow performance.
 
