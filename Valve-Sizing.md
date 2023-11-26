@@ -78,7 +78,7 @@ System Media
 *** 
 # Valve Sizing and Selection
 
-> [!Tip]:
+> [!Tip]
 > https://www.swagelok.com/en/toolbox/cv-calculator
 
 - This calculator can be used to help select a valve with enough flow capacity for a given application. 
