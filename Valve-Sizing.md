@@ -15,6 +15,10 @@
 
 [Selection and Sizing of Pressure Relief Valves](https://pdhonline.com/courses/m112/m112content.pdf)
 
+[Ultimate Pressure Relief Handbook](https://www.emerson.com/documents/automation/pressure-relief-valve-engineering-handbook-en-gb-4244934.pdf)
+
+[Full Emerson Control Valve Handbook](https://www.emerson.com/documents/automation/control-valve-handbook-en-3661206.pdf)
+
 
 [How to Choose a Regulator](https://www.swagelok.com/en/blog/how-to-choose-a-regulator)
 
@@ -105,5 +109,19 @@ System Media
 - The valve flow coefficient (Cv) is a convenient way to represent flow capacity of a valve across a range of fluids and process parameters. 
 - The Cv calculator will calculate either Cv or flow using the supplied additional parameters of fluid, inlet and outlet pressure, and fluid temperature. - The calculations can be performed for either liquid or gas flow. 
 - Choosing a valve with a Cv value sufficiently larger than the calculated Cv will help provide expected flow performance.
+
+
+***
+# Tracking equations used by Previous Torito Team
+
+![image](https://github.com/usfsoar/torito-23-24/assets/136116008/0320875e-d326-47fc-8929-e4ffafaf5602)
+![image](https://github.com/usfsoar/torito-23-24/assets/136116008/5476bddb-8983-498b-b6cf-57eb946c4428)
+![image](https://github.com/usfsoar/torito-23-24/assets/136116008/ccfb87cd-6bf6-4182-a4ff-fe16c80e54f5)
+
+*** 
+# Important Control Valve Tables
+![image](https://github.com/usfsoar/torito-23-24/assets/136116008/affad747-b807-4548-8bfc-a7585a4cf154)
+![image](https://github.com/usfsoar/torito-23-24/assets/136116008/fb13c841-3a2b-4c5e-a272-1aecc72239b8)
+
 
 
