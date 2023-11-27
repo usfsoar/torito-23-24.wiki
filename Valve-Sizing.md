@@ -82,8 +82,18 @@ Process Sensitivity
 System Media
 - Understand material compatibility between all elements of your regulator and your system media
 
-> [!Note]:
+> [!Note]
 > Your regulator supplier should be able to provide you with sizing information, pressure and flow requirements, temperature ranges, and the correct mode of control for your system needs. 
+
+
+> [!Tip]
+> [Flow Curve Calculator](https://www.swagelok.com/en/toolbox/regulator-flow-curve)
+
+> You can:
+
+> - View the performance of one regulator in up to four different applications
+> - Compare the performance of up to four different regulators in the same application
+> - View any combination of regulators and applications, adding up to four total, on the same graph
 
 *** 
 # Valve Sizing and Selection
@@ -95,4 +105,5 @@ System Media
 - The valve flow coefficient (Cv) is a convenient way to represent flow capacity of a valve across a range of fluids and process parameters. 
 - The Cv calculator will calculate either Cv or flow using the supplied additional parameters of fluid, inlet and outlet pressure, and fluid temperature. - The calculations can be performed for either liquid or gas flow. 
 - Choosing a valve with a Cv value sufficiently larger than the calculated Cv will help provide expected flow performance.
+
 
