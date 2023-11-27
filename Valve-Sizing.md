@@ -1,4 +1,14 @@
-# SECTIONS
+
+# Sections
+[How to Choose a Regulator](https://github.com/usfsoar/torito-23-24/wiki/Valve-Sizing#how-to-choose-a-regulator)
+
+[Valve Sizing and Selection](https://github.com/usfsoar/torito-23-24/wiki/Valve-Sizing#valve-sizing-and-selection)
+
+
+
+
+
+# Resources
 
 [ASME Section VIII](https://dam.bakerhughes.com/m/53e77b4e98239f8f/original/CN-Valve-Sizing-Tech-Spec-GEA31796C-English-pdf.pdf)
 
