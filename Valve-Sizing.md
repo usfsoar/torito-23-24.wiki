@@ -114,6 +114,7 @@ System Media
 ***
 # Tracking equations used by Previous Torito Team
 
+Received from: https://www.emerson.com/documents/automation/pressure-relief-valve-engineering-handbook-en-gb-4244934.pdf
 ![image](https://github.com/usfsoar/torito-23-24/assets/136116008/0320875e-d326-47fc-8929-e4ffafaf5602)
 ![image](https://github.com/usfsoar/torito-23-24/assets/136116008/5476bddb-8983-498b-b6cf-57eb946c4428)
 ![image](https://github.com/usfsoar/torito-23-24/assets/136116008/ccfb87cd-6bf6-4182-a4ff-fe16c80e54f5)
