@@ -5,7 +5,8 @@
 [Valve Sizing and Selection](https://github.com/usfsoar/torito-23-24/wiki/Valve-Sizing#valve-sizing-and-selection)
 
 
-
+# Team Progress
+[Torito Chemical Dec 26 - Jan 16](https://docs.google.com/document/d/1IOOx5kR4QLc2YVjkCQ4nunZV2X9WPPYChnEuM9L_Fuc/edit)
 
 
 # Resources
