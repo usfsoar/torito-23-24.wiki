@@ -1,0 +1,3 @@
+## The following files encompass work that involves the entire team. The purpose is to capture all ideas, thoughts and analyses across the team, rather than sub-teams. Sub teams of course can still document their work in their respective areas. But strongly encouraged to move them to this area for holistic viewing
+
+🐯 [RPA Analysis on Injector Plate](https://usfedu.sharepoint.com/:w:/r/teams/SocietyofAeronauticsandRocketryGRP/Shared%20Documents/Torito/Torito_Propulsion/SolidWorks%20Files/Resin%20Print%20FEA%20Analysis%20Version%201.docx?d=w74c8444185f24fb5bef9edb0c2f52fef&csf=1&web=1&e=uZJEdS)
